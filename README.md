@@ -1,4 +1,7 @@
-# VIBE-IDE
+=======
+# VIBE_IDE
+
+VIBE-IDE — A Visual Intent Build Engine that transforms structured natural language into real code.
 
 A modern IDE for the VIBE language, built with Electron, Vite, and React. Features project management, file explorer, Monaco editor integration, and VIBE language parsing/generation.
 
@@ -63,4 +66,9 @@ npm run start  # Runs packaged Electron app
 ISC
 
 Built with ❤️ for VIBE language development.
+>>>>>>> ce81e8c11c15e3ccfa7aa59d3133213e6f58826e
 
+=======
+# VIBE_IDE
+VIBE-IDE — A Visual Intent Build Engine that transforms structured natural language into real code.
+>>>>>>> ce81e8c11c15e3ccfa7aa59d3133213e6f58826e
