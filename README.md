@@ -1,11 +1,8 @@
-=======
 # VIBE_IDE
 
 VIBE-IDE — A Visual Intent Build Engine that transforms structured natural language into real code.
 
 A modern IDE for the VIBE language, built with Electron, Vite, and React. Features project management, file explorer, Monaco editor integration, and VIBE language parsing/generation.
-
-![Logo](electron/assets/logoSVG.svg)
 
 ## Features
 - VIBE language parser, AST builder, HTML/Python code generator
